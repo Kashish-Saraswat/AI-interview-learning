@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/interview_db
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+openai:
+  api-key: sk-1234ijkl1234ijkl1234ijkl1234ijkl1234ijkl
+
+server:
+  port: 9090
